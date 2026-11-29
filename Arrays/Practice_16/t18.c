@@ -44,15 +44,15 @@ int main() {
     printArray(arr, n);
     // =====================================
     int i , j, d =0;
-    int count[10];
+    int count[10] = {0};
     for(i = 0; i <= 9; i++){
 		for(j = 0; j < n; j++){
 			if(i == arr[j]){
-				d++;
+				count[i]++;
 			}
-	}if(d>0){
+	}if(count[i] > 0){
 		printf("%d: ", i);
-		for (j = 0; j < d; j++)
+		for (j = 0; j < count[i]; j++)
 			printf("*");
 		printf("\n");	
 }
