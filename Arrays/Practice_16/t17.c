@@ -36,7 +36,7 @@ float Median(int arr[], int n){
 		median = (arr[n/2] + arr[(n/2)-1])/2.0;
 	
 	else
-		median = arr[(n/2) -1];
+		median = arr[(n/2)];
 		
 	return median;
 }
@@ -64,6 +64,5 @@ int main() {
    // printf("Final array: ")
    	printArray(arr, n);
 	printf("\n%.1f", Median(arr, n));
-    
-    return 0;
+        return 0;
 }
