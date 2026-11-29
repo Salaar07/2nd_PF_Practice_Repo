@@ -43,7 +43,7 @@ int main() {
     // =====================================
     int i , j;
     int count = 0, maxCount =0, maxVal = 0;
-    for(i = 0; i < n ; i++){
+    for(i = 1; i < n ; i++){
     	count = 0;
     	for(j = 0; j < n ; j++){
     		if(arr[j] == arr[i])
