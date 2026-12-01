@@ -6,6 +6,7 @@ void printArr(int arr[],int size){
 	int i;
 	for(i = 0; i <size; i++)
 		printf("%d ", arr[i]);
+		printf("\n");
 	}
 void scanArr(int arr[], int size){
 	int i;
@@ -22,20 +23,17 @@ void swap(int a, int b){
 	b = b^a;
 	a = a^b;
 }
-void InsertionSort(int arr[], size){
+void InsertionSort(int arr[], int size){
 	int curr, prev, i, j;
 	for(i = 1; i < size ; i++){
 		curr = i;
-		prev = i-1
-		for(j = 0; j < size; j++){
-			if(arr[prev] < arr[curr])
-				swap(arr[curr], arr[prev]);
+		prev = i-1;
+		while( j )
+			if(arr[prev] > arr[curr])
+			arr[j]	 = arr[curr];
 		}
 		curr =  j;
 	}
-	
-	
-}
 
 int main(){
 #define N 100
@@ -43,7 +41,7 @@ srand(time(0));
 int size,i,x;
  printf("N: ");
 scanf("%d",&size );
-int arr[N];
+int arr[size];
 genArr(arr, size);
 printArr(arr, size);
 scanf("X: %d", &x);
