@@ -41,12 +41,14 @@ int main() {
     // =====================================
     int H, W, sum = 0;
     H = 8, W = 6;
-    for(i = 0; i< W; i++){
-	   	for(j = 0; j < H ; j++){
-			if((i+ j)%2 == 0) 	printf("%2d ", arr[i*W + j]);
-			else 				printf(".");
-		}
-		printf("\n");
+    int r , c;
+    for(i = 0; i < 48; i++){
+	   	r = i/W;
+	   	c = i%W;
+	   	if((r+c)%2 == 0) 	printf("%2d ", arr[r*W + c]);
+	   	else 				printf(".");
+	   	if(c  == W - 1)
+			printf("\n");
 		}
 
 	   // printf("Final array: ");
