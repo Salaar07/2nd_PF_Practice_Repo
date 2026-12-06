@@ -1,19 +1,10 @@
-/*  */
+/* Task 1: Fill the 48-element array with 0–47 and print the sum of each row and each column in
+the 8 x 6 view.
+Row 0 sums to 0 + 1 + 2 + 3 + 4 + 5 = 15, and column 0 sums to 0 + 6 + 12 + 18
++ 24 + 30 + 36 + 42 = 168. */
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>
-void scanArray(int arr[], int n) {
-    int i;
-    for(i = 0; i < n; i++) {
-        scanf("%d", &arr[i]);
-    }
-}
-void genArray(int arr[], int n) {
-    int i;
-    for(i = 0; i < n; i++) {
-        arr[i] = rand() % 11;
-    }
-}
 void printArray(int arr[], int n) {
     int i;
     for(i = 0; i < n; i++) {
@@ -58,8 +49,7 @@ int main() {
 		}
 			printf("%d ", sum);
 	}
-	
-   // printf("Final array: ");
+	   // printf("Final array: ");
     //printArray(arr, n);
     return 0;
 }
