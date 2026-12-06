@@ -49,7 +49,5 @@ int main() {
 		}
 			printf("%d ", sum);
 	}
-	   // printf("Final array: ");
-    //printArray(arr, n);
     return 0;
 }
